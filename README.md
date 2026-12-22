@@ -1,9 +1,10 @@
-<p align="center"><picture><source srcset="ds-screen.svg"><img src="ds-screen.svg" width="75%" align="middle" alt="Omran Wahabi"></picture></p>
+<p align="center"><picture><source srcset="ds2-top.svg"><img src="ds2-top.svg" width="96%" align="middle" alt="Omran Wahabi"></picture></p>
 
 <div align="center">
 <details name="ds">
-<summary><picture><source srcset="app-education.svg"><img src="app-education.svg" width="75%" align="middle" alt="Education"></picture></summary>
+<summary><picture><source srcset="ds2-education.svg"><img src="ds2-education.svg" width="96%" align="middle" alt="Education"></picture></summary>
 <div align="left">
+<br>
 
 I'm Omran Wahabi, a third-year business and computer science student at Wilfrid Laurier University.
 
@@ -16,14 +17,17 @@ I'm working toward data engineering. I like building the pipelines that turn mes
 
 [LinkedIn](https://www.linkedin.com/in/omranw) · [waha4836@mylaurier.ca](mailto:waha4836@mylaurier.ca)
 
+<br>
+
 </div>
 </details>
 </div>
 
 <div align="center">
 <details name="ds">
-<summary><picture><source srcset="app-experience.svg"><img src="app-experience.svg" width="75%" align="middle" alt="Experience"></picture></summary>
+<summary><picture><source srcset="ds2-experience.svg"><img src="ds2-experience.svg" width="96%" align="middle" alt="Experience"></picture></summary>
 <div align="left">
+<br>
 
 **Data Analytics & Optimization Co-op** · Loblaw Companies Limited, Brampton<br><sub>Jan 2027</sub>
 
@@ -43,14 +47,17 @@ I'm working toward data engineering. I like building the pipelines that turn mes
 
 [LinkedIn](https://www.linkedin.com/in/omranw) · [waha4836@mylaurier.ca](mailto:waha4836@mylaurier.ca)
 
+<br>
+
 </div>
 </details>
 </div>
 
 <div align="center">
 <details name="ds">
-<summary><picture><source srcset="app-projects.svg"><img src="app-projects.svg" width="75%" align="middle" alt="Projects"></picture></summary>
+<summary><picture><source srcset="ds2-projects.svg"><img src="ds2-projects.svg" width="96%" align="middle" alt="Projects"></picture></summary>
 <div align="left">
+<br>
 
 **[Hardware Market Intelligence](https://github.com/OmranWahabi/Hardware-Market-Intelligence)** · Python, TypeScript, Next.js, R
 <br>Forecasts PC hardware prices with Prophet and Gradient Boosting, using 76,671 historical price observations across 17 products. Includes a Streamlit dashboard.
@@ -62,14 +69,17 @@ I'm working toward data engineering. I like building the pipelines that turn mes
 
 [LinkedIn](https://www.linkedin.com/in/omranw) · [waha4836@mylaurier.ca](mailto:waha4836@mylaurier.ca)
 
+<br>
+
 </div>
 </details>
 </div>
 
 <div align="center">
 <details name="ds">
-<summary><picture><source srcset="app-skills.svg"><img src="app-skills.svg" width="75%" align="middle" alt="Skills"></picture></summary>
+<summary><picture><source srcset="ds2-skills.svg"><img src="ds2-skills.svg" width="96%" align="middle" alt="Skills"></picture></summary>
 <div align="left">
+<br>
 
 **Languages:** Python, Java, SQL, C++, TypeScript, JavaScript, R, HTML/CSS
 
@@ -83,7 +93,10 @@ I'm working toward data engineering. I like building the pipelines that turn mes
 
 [LinkedIn](https://www.linkedin.com/in/omranw) · [waha4836@mylaurier.ca](mailto:waha4836@mylaurier.ca)
 
+<br>
+
 </div>
 </details>
 </div>
 
+<p align="center"><picture><source srcset="ds2-base.svg"><img src="ds2-base.svg" width="96%" align="middle" alt=""></picture></p>
