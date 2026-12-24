@@ -18,4 +18,4 @@ I mostly write Python, Java, SQL, C++ and TypeScript. I build with React, Next.j
 
 ### Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/omranw) · [waha4836@mylaurier.ca](mailto:waha4836@mylaurier.ca)
+[LinkedIn](https://www.linkedin.com/in/omranw) · [omranwahabi0@gmail.com](mailto:omranwahabi0@gmail.com)
