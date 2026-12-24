@@ -4,9 +4,7 @@
 
 I'm a third-year business and computer science student at Wilfrid Laurier University, working toward a career in data engineering. I like building the pipelines that turn messy data into something people and models can actually use.
 
-### Where I've worked
-
-Starting January 2027, I'm a **Data Analytics & Optimization Co-op** at **Loblaw Companies Limited**. In 2025, I was a **Business Strategy Analyst** at the **Campbell River Community Foundation**, where I researched markets, built financial models and turned the findings into dashboards. In 2024, I was a **Full-Stack Developer** on the **Calgary Newcomers Guide**, taking a React and Node.js app from prototype to production for 500+ daily users.
+I'm currently working in **Data Analytics & Optimization** at **Loblaw Companies Limited**, focusing on data-driven insights and business optimization.
 
 ### What I've built
 
