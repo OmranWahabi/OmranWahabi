@@ -14,7 +14,7 @@ I'm currently working in **Data Analytics & Optimization** at **Loblaw Companies
 
 ### What I work with
 
-I mostly write Python, Java, SQL, C++ and TypeScript. I build with React, Next.js, Node.js and Pandas, and use tools like Docker, PostgreSQL, Databricks, AWS, Azure and Power BI. I also hold certifications in Databricks Fundamentals, Azure SQL, IBM AI Fundamentals and AWS Cloud Practitioner.
+I mostly write Python, Java, SQL, C++ and TypeScript. I build with React, Next.js, Node.js and Pandas, and use tools like Docker, PostgreSQL, Databricks, AWS, Azure and Power BI. I'm continuing to build my expertise in AWS, Azure, Databricks, and emerging AI technologies.
 
 ### Let's connect
 
